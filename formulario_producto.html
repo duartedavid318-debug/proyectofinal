@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrar Aeronave - BLACK-BULL</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body style="margin: 0; font-family: 'Poppins', Arial, sans-serif; background-color: #1a1a1a; color: #e0e0e0; display: flex; align-items: center; justify-content: center; padding: 40px 0;">
+
+    <div style="background-color: #2a2a2a; padding: 40px; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.5); width: 100%; max-width: 900px; border-top: 4px solid #00bfff;">
+
+        <h1 style="text-align: center; color: #fff; font-weight: 700; letter-spacing: 1px; margin: 0 0 30px 0; text-transform: uppercase;">
+            Registrar Nueva Aeronave
+        </h1>
+
+        <form action="index.html">
+            
+            <div style="display: flex; gap: 20px; margin-bottom: 20px;">
+                <div style="flex: 1;">
+                    <label for="designacion" style="display: block; margin-bottom: 8px; font-weight: 600; color: #ccc;">Designación (Ej: F-22 Raptor)</label>
+                    <input type="text" id="designacion" placeholder="Introduzca la designación" required 
+                           style="width: calc(100% - 24px); padding: 12px; background-color: #333; border: 1px solid #555; border-radius: 5px; color: #fff; font-size: 1em; font-family: 'Poppins', sans-serif;">
+                </div>
+                <div style="flex: 1;">
+                    <label for="tail_number" style="display: block; margin-bottom: 8px; font-weight: 600; color: #ccc;">Código de Serie (Tail Number)</label>
+                    <input type="text" id="tail_number" placeholder="Ej: AF-07-146" required 
+                           style="width: calc(100% - 24px); padding: 12px; background-color: #333; border: 1px solid #555; border-radius: 5px; color: #fff; font-size: 1em; font-family: 'Poppins', sans-serif;">
+                </div>
+            </div>
+
+            <div style="margin-bottom: 20px;">
+                <label for="descripcion" style="display: block; margin-bottom: 8px; font-weight: 600; color: #ccc;">Briefing de Misión / Descripción</label>
+                <textarea id="descripcion" placeholder="Describa las capacidades y el rol de la aeronave..." 
+                          style="width: calc(100% - 24px); min-height: 80px; padding: 12px; background-color: #333; border: 1px solid #555; border-radius: 5px; color: #fff; font-size: 1em; font-family: 'Poppins', sans-serif; resize: vertical;"></textarea>
+            </div>
+
+            <div style="display: flex; gap: 20px; margin-bottom: 20px;">
+                <div style="flex: 1;">
+                    <label style="display: block; margin-bottom: 8px; font-weight: 600; color: #ccc;">Tipo de Aeronave</label>
+                    <div style="display: flex; flex-direction: column; gap: 5px;">
+                        <label style="color: #ccc;"><input type="radio" name="categoria" checked style="accent-color: #00bfff;"> Avión de Caza (Fighter)</label>
+                        <label style="color: #ccc;"><input type="radio" name="categoria" style="accent-color: #00bfff;"> Bombardero (Bomber)</label>
+                        <label style="color: #ccc;"><input type="radio" name="categoria" style="accent-color: #00bfff;"> Transporte / Carga (Transport)</label>
+                    </div>
+                </div>
+                <div style="flex: 1;">
+                    <label for="fabricante" style="display: block; margin-bottom: 8px; font-weight: 600; color: #ccc;">Fabricante</label>
+                    <select id="fabricante" style="width: 100%; padding: 12px; background-color: #333; border: 1px solid #555; border-radius: 5px; color: #fff; font-size: 1em; font-family: 'Poppins', sans-serif;">
+                        <option>Lockheed Martin</option>
+                        <option>Boeing</option>
+                        <option>Northrop Grumman</option>
+                        <option>General Dynamics</option>
+                    </select>
+                </div>
+                <div style="flex: 1;">
+                    <label style="display: block; margin-bottom: 8px; font-weight: 600; color: #ccc;">Capacidades</label>
+                    <div style="display: flex; flex-direction: column; gap: 5px;">
+                        <label style="color: #ccc;"><input type="checkbox" style="accent-color: #00bfff;"> Capacidad Stealth</label>
+                        <label style="color: #ccc;"><input type="checkbox" style="accent-color: #00bfff;"> Listo para Despliegue</label>
+                    </div>
+                </div>
+            </div>
+
+            <div style="display: flex; gap: 20px; margin-bottom: 20px;">
+                <div style="flex: 1;">
+                    <label for="fecha" style="display: block; margin-bottom: 8px; font-weight: 600; color: #ccc;">Fecha Vuelo Inaugural</label>
+                    <input type="date" id="fecha" style="width: calc(100% - 24px); padding: 12px; background-color: #333; border: 1px solid #555; border-radius: 5px; color: #fff; font-size: 1em; font-family: 'Poppins', sans-serif; color-scheme: dark;">
+                </div>
+                <div style="flex: 1;">
+                    <label for="hora" style="display: block; margin-bottom: 8px; font-weight: 600; color: #ccc;">Hora H (Objetivo)</label>
+                    <input type="time" id="hora" style="width: calc(100% - 24px); padding: 12px; background-color: #333; border: 1px solid #555; border-radius: 5px; color: #fff; font-size: 1em; font-family: 'Poppins', sans-serif; color-scheme: dark;">
+                </div>
+                <div style="flex: 1;">
+                    <label for="color" style="display: block; margin-bottom: 8px; font-weight: 600; color: #ccc;">Color de Camuflaje</label>
+                    <input type="color" id="color" value="#555555" style="width: 100%; height: 50px; padding: 0; border: 1px solid #555; border-radius: 5px; background-color: #333;">
+                </div>
+            </div>
+
+            <div style="display: flex; gap: 20px; margin-bottom: 20px;">
+                <div style="flex: 1;">
+                    <label for="stock" style="display: block; margin-bottom: 8px; font-weight: 600; color: #ccc;">Unidades en Flota</label>
+                    <input type="number" id="stock" value="1" style="width: calc(100% - 24px); padding: 12px; background-color: #333; border: 1px solid #555; border-radius: 5px; color: #fff; font-size: 1em; font-family: 'Poppins', sans-serif;">
+                </div>
+                <div style="flex: 2;">
+                    <label for="calidad" style="display: block; margin-bottom: 8px; font-weight: 600; color: #ccc;">Estado Operativo (0-100%)</label>
+                    <input type="range" id="calidad" min="0" max="100" value="100" style="width: 100%; margin-top: 15px; accent-color: #00bfff;">
+                </div>
+            </div>
+
+            <div style="display: flex; gap: 20px; margin-bottom: 20px;">
+                <div style="flex: 1;">
+                    <label for="url" style="display: block; margin-bottom: 8px; font-weight: 600; color: #ccc;">URL de Ficha Técnica</label>
+                    <input type="url" id="url" placeholder="https://ejemplo.com/specs" style="width: calc(100% - 24px); padding: 12px; background-color: #333; border: 1px solid #555; border-radius: 5px; color: #fff; font-size: 1em; font-family: 'Poppins', sans-serif;">
+                </div>
+                <div style="flex: 1;">
+                    <label for="email" style="display: block; margin-bottom: 8px; font-weight: 600; color: #ccc;">Email de Soporte de Vuelo</label>
+                    <input type="email" id="email" placeholder="soporte@baseaerea.mil" style="width: calc(100% - 24px); padding: 12px; background-color: #333; border: 1px solid #555; border-radius: 5px; color: #fff; font-size: 1em; font-family: 'Poppins', sans-serif;">
+                </div>
+                <div style="flex: 1;">
+                    <label for="tel" style="display: block; margin-bottom: 8px; font-weight: 600; color: #ccc;">Línea de Mando (Tel)</label>
+                    <input type="tel" id="tel" placeholder="123-456-7890" style="width: calc(100% - 24px); padding: 12px; background-color: #333; border: 1px solid #555; border-radius: 5px; color: #fff; font-size: 1em; font-family: 'Poppins', sans-serif;">
+                </div>
+            </div>
+
+            <div style="display: flex; gap: 20px; margin-bottom: 20px;">
+                <div style="flex: 1;">
+                    <label for="etiquetas" style="display: block; margin-bottom: 8px; font-weight: 600; color: #ccc;">Etiquetas Tácticas</label>
+                    <input type="text" id="etiquetas" placeholder="Ej: Stealth, 5a Gen, SupAerea" style="width: calc(100% - 24px); padding: 12px; background-color: #333; border: 1px solid #555; border-radius: 5px; color: #fff; font-size: 1em; font-family: 'Poppins', sans-serif;">
+                </div>
+                <div style="flex: 1;">
+                    <label for="imagenes" style="display: block; margin-bottom: 8px; font-weight: 600; color: #ccc;">Imágenes de Reconocimiento</label>
+                    <input type="file" id="imagenes" multiple style="width: 100%; padding: 12px; background-color: #333; border: 1px solid #555; border-radius: 5px; color: #ccc; font-size: 1em; font-family: 'Poppins', sans-serif;">
+                </div>
+            </div>
+
+            <div style="display: flex; justify-content: flex-end; gap: 15px; border-top: 1px solid #444; padding-top: 20px; margin-top: 30px;">
+                <button type="reset" 
+                        style="width: 200px; padding: 14px; background-color: #6c757d; color: #fff; border: none; border-radius: 5px; font-weight: 700; font-size: 1em; cursor: pointer; text-transform: uppercase; letter-spacing: 1px; font-family: 'Poppins', sans-serif;">
+                    Limpiar Datos
+                </button>
+                <button type="submit" 
+                        style="width: 200px; padding: 14px; background-color: #00bfff; color: #000; border: none; border-radius: 5px; font-weight: 700; font-size: 1em; cursor: pointer; text-transform: uppercase; letter-spacing: 1px; font-family: 'Poppins', sans-serif;">
+                    Registrar Aeronave
+                </button>
+            </div>
+
+        </form>
+    </div>
+
+</body>
+</html>
